@@ -88,7 +88,7 @@
       {
         "name": "Starter",
         "description": "Jednoduchý, profesionální prezentační web, díky kterému vás lidé najdou online.",
-        "priceLabel": "Nejlepší pro jednostránkovou prezentaci",
+        "priceLabel": "Od 2 400 Kč",
         "features": [
           "Jednostránkový design",
           "Responzivní pro mobily",
@@ -102,7 +102,7 @@
         "name": "Growth",
         "badge": "Nejoblíbenější",
         "description": "Vícestránkový web s formuláři pro poptávky a jednoduchou administrací pro správu obsahu.",
-        "priceLabel": "Nejlepší pro rostoucí firmu",
+        "priceLabel": "Od 8 500 Kč",
         "features": [
           "Vícestránkový web",
           "Kontaktní a poptávkové formuláře",
@@ -115,7 +115,7 @@
       {
         "name": "Custom",
         "description": "Zcela individuální řešení pro náročnější projekty — vlastní funkce, integrace a škálování.",
-        "priceLabel": "Nejlepší pro pokročilé požadavky",
+        "priceLabel": "Individuální nabídka",
         "features": [
           "Vlastní funkce a integrace",
           "Uživatelské účty, rezervace nebo e-shop",

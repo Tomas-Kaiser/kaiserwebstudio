@@ -88,7 +88,7 @@
       {
         "name": "Starter",
         "description": "A simple, professional presentation site to get your business found online.",
-        "priceLabel": "Best for a single-page presence",
+        "priceLabel": "From €99",
         "features": [
           "Single-page design",
           "Mobile responsive",
@@ -102,7 +102,7 @@
         "name": "Growth",
         "badge": "Most popular",
         "description": "A multi-page site with lead-capture forms and a simple admin panel to manage content yourself.",
-        "priceLabel": "Best for a growing business",
+        "priceLabel": "From €349",
         "features": [
           "Multi-page site",
           "Contact & inquiry forms",
@@ -115,7 +115,7 @@
       {
         "name": "Custom",
         "description": "A fully custom build for complex needs — bespoke features, integrations, and scale.",
-        "priceLabel": "Best for advanced requirements",
+        "priceLabel": "Custom quote",
         "features": [
           "Custom functionality & integrations",
           "Accounts, bookings, or e-commerce",

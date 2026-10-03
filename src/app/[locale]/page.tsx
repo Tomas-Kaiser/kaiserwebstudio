@@ -368,7 +368,7 @@ export default function Home() {
                   </CardHeader>
 
                   <CardContent className="flex flex-1 flex-col gap-4">
-                    <p className="text-sm font-medium text-muted-foreground">
+                    <p className="text-2xl font-bold tracking-tight text-foreground">
                       {tier.priceLabel}
                     </p>
 
