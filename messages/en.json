@@ -17,7 +17,12 @@
     "subtitle": "I design and build fast, easy-to-find websites for growing businesses — so people can find you, trust you, and get in touch.",
     "primaryCta": "Get a free quote",
     "secondaryCta": "See services",
-    "imageAlt": "Illustration of a website being built, easy to find, and growing a business"
+    "imageAlt": "Websites built by Kaiser Web Studio, shown on phones",
+    "trust": {
+      "direct": "You work directly with me",
+      "price": "Websites from {price}",
+      "quote": "Free, no-obligation quote"
+    }
   },
   "Showcase": {
     "title": "Recent work",
@@ -41,7 +46,7 @@
         "highlights": [
           "Opening hours and location at a glance",
           "Easy way for customers to get in touch",
-          "Looks great on phones and desktops"
+          "A warm, bookish look that matches the shop's character"
         ]
       }
     ]
@@ -72,23 +77,23 @@
   "Testimonials": {
     "eyebrow": "Testimonials",
     "title": "What clients say",
-    "subtitle": "Client testimonials",
     "items": [
       {
         "quote": "Fantastic experience! The website hajekjan.com looks absolutely stunning. Communication was perfect at every step, and the entire process was smooth and enjoyable. Highly recommended!",
         "name": "Jan Hájek",
-        "role": "Photography Site / Business"
+        "role": "Photographer, hajekjan.com"
       }
     ]
   },
   "Packages": {
     "title": "Packages",
     "subtitle": "Three starting points — every project is scoped to what your business actually needs.",
+    "priceFrom": "From {price}",
     "tiers": [
       {
         "name": "Starter",
         "description": "A simple, professional presentation site to get your business found online.",
-        "priceLabel": "From €99",
+        "price": "€99",
         "features": [
           "Single-page design",
           "Mobile responsive",
@@ -102,7 +107,7 @@
         "name": "Growth",
         "badge": "Most popular",
         "description": "A multi-page site with lead-capture forms and a simple admin panel to manage content yourself.",
-        "priceLabel": "From €349",
+        "price": "€349",
         "features": [
           "Multi-page site",
           "Contact & inquiry forms",
@@ -302,5 +307,47 @@
   "Cta": {
     "title": "Ready for a website that brings you more customers?",
     "subtitle": "Tell me about your business and get a free, no-obligation quote."
+  },
+  "Intro": {
+    "eyebrow": "Who you'll work with",
+    "title": "Hi, I'm Tomas",
+    "body": "I'm a software engineer with 6+ years of experience, and I build every website myself. No account managers, no handoffs — you talk directly to the person designing and coding your site.",
+    "points": [
+      "One point of contact from first call to launch",
+      "Clear communication in English or Czech",
+      "Support after your site goes live"
+    ],
+    "cta": "More about me",
+    "photoAlt": "Portrait of Tomas, the engineer behind Kaiser Web Studio"
+  },
+  "Faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions you might have",
+    "items": [
+      {
+        "q": "How long does it take to build a website?",
+        "a": "It depends on the size of the project. A one-page site is much quicker than a multi-page site with an admin panel. You'll get a clear timeline together with your quote, before any work starts."
+      },
+      {
+        "q": "What do I need to prepare?",
+        "a": "Just an idea of what you want the site to do. Texts, photos and your logo help, but if you don't have them ready, we'll figure it out together."
+      },
+      {
+        "q": "Do I own the website?",
+        "a": "Yes. Once the project is paid, the website and its content are yours."
+      },
+      {
+        "q": "Are there any ongoing costs?",
+        "a": "Usually just the domain and hosting, which are often cheap or free for smaller sites. I'll explain the options up front so there are no surprises."
+      },
+      {
+        "q": "Can you redesign my existing website?",
+        "a": "Yes. I can rebuild an outdated site from scratch or improve the one you have — we'll pick whatever makes more sense for your budget."
+      },
+      {
+        "q": "What happens after launch?",
+        "a": "I'm available for updates, fixes and small changes whenever you need them. With the admin panel in the Growth package, you can also edit content yourself."
+      }
+    ]
   }
 }

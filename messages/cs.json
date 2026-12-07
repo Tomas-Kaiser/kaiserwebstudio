@@ -17,7 +17,12 @@
     "subtitle": "Navrhuji a vytvářím rychlé a snadno dohledatelné webové stránky pro rostoucí firmy — aby vás lidé našli, důvěřovali vám a ozvali se.",
     "primaryCta": "Nezávazná nabídka",
     "secondaryCta": "Zobrazit služby",
-    "imageAlt": "Ilustrace webu, který je snadno dohledatelný a pomáhá firmě růst"
+    "imageAlt": "Weby od Kaiser Web Studio zobrazené na mobilech",
+    "trust": {
+      "direct": "Komunikujete přímo se mnou",
+      "price": "Weby od {price}",
+      "quote": "Nezávazná nabídka zdarma"
+    }
   },
   "Showcase": {
     "title": "Poslední práce",
@@ -41,7 +46,7 @@
         "highlights": [
           "Otevírací doba a lokace na první pohled",
           "Snadný kontakt pro zákazníky",
-          "Skvěle vypadá na mobilu i počítači"
+          "Útulný knižní vzhled, který odpovídá charakteru obchodu"
         ]
       }
     ]
@@ -72,23 +77,23 @@
   "Testimonials": {
     "eyebrow": "Reference",
     "title": "Co říkají klienti",
-    "subtitle": "Reference od klientů",
     "items": [
       {
         "quote": "Fantastický zážitek! Web hajekjan.com vypadá naprosto skvěle. Komunikace byla v každém kroku perfektní a celý proces probíhal hladce a příjemně. Vřele doporučuji!",
         "name": "Jan Hájek",
-        "role": "Fotografický web / Firma"
+        "role": "Fotograf, hajekjan.com"
       }
     ]
   },
   "Packages": {
     "title": "Balíčky",
     "subtitle": "Tři výchozí body — každý projekt přizpůsobím tomu, co vaše firma skutečně potřebuje.",
+    "priceFrom": "Od {price}",
     "tiers": [
       {
         "name": "Starter",
         "description": "Jednoduchý, profesionální prezentační web, díky kterému vás lidé najdou online.",
-        "priceLabel": "Od 2 400 Kč",
+        "price": "2 400 Kč",
         "features": [
           "Jednostránkový design",
           "Responzivní pro mobily",
@@ -102,7 +107,7 @@
         "name": "Growth",
         "badge": "Nejoblíbenější",
         "description": "Vícestránkový web s formuláři pro poptávky a jednoduchou administrací pro správu obsahu.",
-        "priceLabel": "Od 8 500 Kč",
+        "price": "8 500 Kč",
         "features": [
           "Vícestránkový web",
           "Kontaktní a poptávkové formuláře",
@@ -302,5 +307,47 @@
   "Cta": {
     "title": "Chcete web, který vám přivede víc zákazníků?",
     "subtitle": "Napište mi o svém podnikání a získejte nezávaznou nabídku zdarma."
+  },
+  "Intro": {
+    "eyebrow": "S kým budete spolupracovat",
+    "title": "Ahoj, jsem Tomáš",
+    "body": "Jsem softwarový inženýr s více než 6 lety zkušeností a každý web stavím sám. Žádní prostředníci ani předávání mezi lidmi — mluvíte přímo s tím, kdo váš web navrhuje i programuje.",
+    "points": [
+      "Jeden kontakt od prvního hovoru až po spuštění",
+      "Jasná komunikace česky i anglicky",
+      "Podpora i po spuštění webu"
+    ],
+    "cta": "Více o mně",
+    "photoAlt": "Portrét Tomáše, vývojáře za Kaiser Web Studio"
+  },
+  "Faq": {
+    "eyebrow": "Časté dotazy",
+    "title": "Na co se lidé často ptají",
+    "items": [
+      {
+        "q": "Jak dlouho trvá vytvoření webu?",
+        "a": "Záleží na rozsahu. Jednostránkový web je hotový mnohem rychleji než vícestránkový web s administrací. Jasný harmonogram dostanete spolu s nabídkou, ještě než se do čehokoli pustíme."
+      },
+      {
+        "q": "Co si mám připravit?",
+        "a": "Stačí představa o tom, co má web dělat. Texty, fotky a logo pomůžou, ale pokud je nemáte připravené, vymyslíme to společně."
+      },
+      {
+        "q": "Bude web můj?",
+        "a": "Ano. Po zaplacení projektu patří web i jeho obsah vám."
+      },
+      {
+        "q": "Jsou s webem spojené průběžné náklady?",
+        "a": "Obvykle jen doména a hosting, které jsou u menších webů často levné nebo zdarma. Možnosti vám vysvětlím předem, aby vás nic nepřekvapilo."
+      },
+      {
+        "q": "Můžete předělat můj stávající web?",
+        "a": "Ano. Zastaralý web můžu postavit znovu od základu, nebo vylepšit ten současný — vybereme, co bude dávat větší smysl pro váš rozpočet."
+      },
+      {
+        "q": "Co se děje po spuštění?",
+        "a": "Jsem k dispozici pro aktualizace, opravy a drobné úpravy, kdykoliv je potřeba. S administrací v balíčku Growth si navíc obsah můžete upravovat sami."
+      }
+    ]
   }
 }
