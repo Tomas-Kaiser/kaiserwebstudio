@@ -250,18 +250,18 @@ export default function Home() {
       />
 
       {/* Hero */}
-      <section className="relative isolate w-full overflow-hidden bg-navy px-4 pt-10 pb-20 sm:pt-12 lg:pb-24">
+      <section className="relative isolate flex min-h-[calc(100svh-4rem)] w-full flex-col justify-center overflow-hidden bg-navy px-4 pt-10 pb-20 sm:pt-12 lg:pb-24">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute top-0 left-1/4 -z-10 size-[36rem] -translate-x-1/2 -translate-y-1/3 rounded-full bg-violet/25 blur-3xl"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute top-1/4 right-[10%] -z-10 size-96 rounded-full bg-gold/10 blur-3xl"
+          className="pointer-events-none absolute top-1/4 right-[10%] -z-10 hidden size-96 rounded-full bg-gold/10 blur-3xl lg:block"
         />
 
-        <div className="mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-[1.15fr_1fr] lg:gap-10">
-          <div className="-mt-3 flex flex-col items-center gap-6 text-center lg:-mt-12 lg:items-start lg:text-left">
+        <div className="mx-auto grid w-full max-w-6xl items-center gap-14 lg:grid-cols-[1.15fr_1fr] lg:gap-10">
+          <div className="relative -mt-3 flex flex-col items-center gap-6 text-center lg:-mt-12 lg:items-start lg:text-left">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute top-1/3 left-1/3 -z-10 hidden size-[30rem] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet/15 blur-3xl lg:block 2xl:top-1/5 2xl:left-1/5"
+            />
             <Badge className="h-6 border-gold/40 bg-gold/15 px-3 text-sm text-gold">
               {t("eyebrow")}
             </Badge>
@@ -309,7 +309,11 @@ export default function Home() {
           <div className="relative mx-auto flex h-[26rem] w-full max-w-md items-center justify-center sm:h-[32rem]">
             <div
               aria-hidden="true"
-              className="absolute inset-10 rounded-full bg-linear-to-br from-violet/40 to-gold/25 blur-3xl"
+              className="pointer-events-none absolute top-0 left-1/2 -z-10 size-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet/20 blur-3xl lg:hidden"
+            />
+            <div
+              aria-hidden="true"
+              className="absolute inset-10 hidden rounded-full bg-linear-to-br from-violet/40 to-gold/25 blur-3xl lg:block"
             />
             {showcaseMeta.slice(0, heroPhonePlacements.length).map((meta, index) => (
               <PhoneFrame
